@@ -145,7 +145,7 @@ Tests can be run by executing following command from the root of the project:
 ```bash
 $ mvn test
 ```
-
+a
 ## Helper Tools
 
 ### HAL REST Browser
