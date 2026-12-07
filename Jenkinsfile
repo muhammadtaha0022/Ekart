@@ -25,14 +25,14 @@ pipeline {
 
     stages {
 
-        stage('Git Checkout') {
-            steps {
-                git branch: 'main',
-                    changelog: false,
-                    poll: false,
-                    url: 'https://github.com/muhammadtaha0022/Ekart.git'
-            }
-        }
+    stage('Git Checkout') {
+    steps {
+        git branch: 'main',
+            changelog: true,
+            poll: true,
+            url: 'https://github.com/muhammadtaha0022/Ekart.git'
+    }
+}
 
         stage('Compile') {
             steps {
